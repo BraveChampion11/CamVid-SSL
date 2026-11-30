@@ -1,23 +1,34 @@
 # Python
 __pycache__/
 *.py[cod]
-*.pyc
-.venv/
+*.log
+.pytest_cache/
+
+# Virtual environments
 venv/
+.venv/
+env/
 
-# Dataset
-/data/CamVid/
-
-# Model checkpoints
-*.pth
-*.pt
-
-# Environment
+# Secrets
 .env
 .env.*
+!.env.example
 
-# Generated visualizations
-evaluation/visualizations/
+# Dataset
+data/
+datasets/CamVid/
 
-# IDE
-.vscode/
+# Training artifacts
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Temporary files
+.cache/
+.ipynb_checkpoints/
+.chroma/
+.state/
+
+# System
+.DS_Store
